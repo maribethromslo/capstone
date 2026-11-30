@@ -41,6 +41,7 @@ document.querySelectorAll("[data-dialog]").forEach((b) =>
     content.className = "";
     content.replaceChildren();
     const h = document.createElement("h2");
+    h.id = "modal-heading";
     h.textContent = title;
     content.append(h);
     paras.forEach((t) => {
@@ -56,6 +57,7 @@ document.querySelectorAll("[data-image]").forEach((b) =>
     content.className = "modal-img";
     content.replaceChildren();
     const h = document.createElement("h2");
+    h.id = "modal-heading";
     h.textContent = b.dataset.title;
     const img = document.createElement("img");
     img.src = b.dataset.image;
