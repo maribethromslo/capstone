@@ -365,6 +365,11 @@ main > .hero { display:flex; flex-direction:column; align-items:stretch; gap:28p
 .prototype-gallery figcaption { font-size:16px; margin-top:12px; }
 @media(max-width:700px) { .prototype-gallery { grid-template-columns:1fr; } }
 </style>
+<style>
+/* Fill prototype frames with the photographs, without background sidebars. */
+.prototype-gallery img { object-fit:cover; object-position:center; }
+.prototype-gallery img[src$="BadgesOfHonor_LeatherPatchHatPrototype.webp"] { object-position:center 60%; }
+</style>
 </head>
   <body>
     <a class="skip" href="#main-content">Skip to content</a>
