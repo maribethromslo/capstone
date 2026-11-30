@@ -354,6 +354,10 @@ main > .hero { display:flex; flex-direction:column; align-items:stretch; gap:28p
 .context-triptych .opportunity-alignment-spacer { visibility:hidden; }
 @media(max-width:650px) { .context-triptych .opportunity-alignment-spacer { display:none; } }
 </style>
+<style>
+.badge-artwork-grid .category-badge-artwork { display:block; width:100%; max-width:240px; height:260px; object-fit:contain; margin:0 auto 18px; background:transparent; border:0; border-radius:0; }
+@media(max-width:650px) { .badge-artwork-grid .category-badge-artwork { height:clamp(140px,36vw,220px); } }
+</style>
 </head>
   <body>
     <a class="skip" href="#overview">Skip to content</a>
@@ -544,51 +548,16 @@ main > .hero { display:flex; flex-direction:column; align-items:stretch; gap:28p
             </p>
           </div>
         </div>
-        <div class="badge-grid">
-          <article>
-            <div class="badge b0"><span>✳</span><small>DIAGNOSIS</small></div>
-            <p>Diagnosis</p>
-          </article>
-          <article>
-            <div class="badge b1"><span>✳</span><small>TREATMENT</small></div>
-            <p>Treatment</p>
-          </article>
-          <article>
-            <div class="badge b2">
-              <span>✳</span><small>LIVING WITH ILLNESS</small>
-            </div>
-            <p>Living with illness</p>
-          </article>
-          <article>
-            <div class="badge b3">
-              <span>✳</span><small>CHRONIC ILLNESS</small>
-            </div>
-            <p>Chronic illness</p>
-          </article>
-          <article>
-            <div class="badge b0"><span>✳</span><small>CAREGIVER</small></div>
-            <p>Caregiver</p>
-          </article>
-          <article>
-            <div class="badge b1">
-              <span>✳</span><small>MENTAL HEALTH</small>
-            </div>
-            <p>Mental health</p>
-          </article>
-          <article>
-            <div class="badge b2">
-              <span>✳</span><small>EVERYDAY WINS</small>
-            </div>
-            <p>Everyday wins</p>
-          </article>
-          <article>
-            <div class="badge b3"><span>✳</span><small>HOPE</small></div>
-            <p>Hope</p>
-          </article>
+        <div class="badge-grid badge-artwork-grid">
+          <article><img class="category-badge-artwork" src="assets/badge01.webp" alt="First MRI Bravery badge" width="240" height="260" loading="lazy" /><p>Diagnosis</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge02.webp" alt="Chemo Champion badge" width="240" height="260" loading="lazy" /><p>Treatment</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge03.webp" alt="Scar Stories, Owning Mine badge" width="240" height="260" loading="lazy" /><p>Living with illness</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge06.webp" alt="Cancer, Not My Whole Story badge" width="240" height="260" loading="lazy" /><p>Chronic illness</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge08.webp" alt="Village Builder badge" width="240" height="260" loading="lazy" /><p>Caregiver</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge04.webp" alt="Mental Health Matters badge" width="240" height="260" loading="lazy" /><p>Mental health</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge05.webp" alt="Still Here, Still Me badge" width="240" height="260" loading="lazy" /><p>Everyday wins</p></article>
+          <article><img class="category-badge-artwork" src="assets/badge07.webp" alt="Radiation, Targeting Hope badge" width="240" height="260" loading="lazy" /><p>Hope</p></article>
         </div>
-        <p class="small placeholder">
-          Category placeholders · Final badge artwork to come
-        </p>
         <div class="project-block">
           <div class="section-head">
             <div>
