@@ -384,6 +384,33 @@ main > .hero { display:flex; flex-direction:column; align-items:stretch; gap:28p
 .feedback-voices figcaption strong { display:block; }
 @media(max-width:750px) { .feedback-voices { grid-template-columns:1fr; gap:28px; margin:24px 0; } }
 </style>
+<style>
+@font-face { font-family:'BOH Zesty'; src:url('assets/ZestySpiritBold.ttf') format('truetype'); font-display:swap; }
+.section.context-triptych .landscape.map-panel {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:#214b3e; border:0;
+}
+.section.context-triptych .landscape.map-panel::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:url('assets/topographic-map.png') center / cover;
+  filter:grayscale(1) contrast(1.7); mix-blend-mode:multiply; opacity:.32;
+}
+.section.context-triptych .map-panel-label {
+  position:relative; top:auto; left:auto; transform:none;
+  width:100%; max-width:none; margin:0;
+  padding:clamp(26px,3vw,48px); background:transparent;
+  border:0; box-shadow:none; color:#faf7f0;
+}
+.section.context-triptych .map-panel-label > span {
+  font-family:'BOH Zesty','Trebuchet MS',sans-serif;
+  font-weight:normal; font-size:clamp(25px,2.25vw,36px);
+  line-height:1.22; letter-spacing:.015em;
+}
+.section.context-triptych .map-panel-label > p {
+  color:#faf7f0; font-size:clamp(17px,1.35vw,20px); line-height:1.55;
+  margin:28px 0 0;
+}
+</style>
 </head>
   <body>
     <a class="skip" href="#main-content">Skip to content</a>
