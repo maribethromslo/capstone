@@ -88,7 +88,7 @@ const heroCarousel = document.querySelector('.hero-carousel');
 if (heroCarousel) {
   const slides = [...heroCarousel.querySelectorAll('.carousel-slide')];
   const dots = [...heroCarousel.querySelectorAll('[data-slide]')];
-  const captions = ['Badge collection', 'Field guide journal', 'Companion website'];
+  const captions = ['Badge collection', 'Field guide journal', 'Companion website early prototype'];
   let currentSlide = 0;
   function showSlide(index) {
     currentSlide = (index + slides.length) % slides.length;
